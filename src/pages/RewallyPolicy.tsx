@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PolicyLayout from '../components/PolicyLayout'
 
 const LAST_UPDATED = 'August 28, 2026'
@@ -74,8 +75,9 @@ export default function RewallyPolicy() {
       <section>
         <h2>Data retention &amp; deletion</h2>
         <p>
-          You can request deletion of your account and associated data at any time by contacting us
-          at the email below.
+          You can request deletion of your account and associated data at any time. See{' '}
+          <Link to="/rewally/delete-account">how to delete your account</Link> for the steps and
+          what is deleted.
         </p>
       </section>
 

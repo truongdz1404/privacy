@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import './PolicyLayout.css'
 
 type PolicyLayoutProps = {
+  title?: string
   appName: string
   androidPackage: string
   lastUpdated: string
@@ -10,6 +11,7 @@ type PolicyLayoutProps = {
 }
 
 export default function PolicyLayout({
+  title = 'Privacy Policy',
   appName,
   androidPackage,
   lastUpdated,
@@ -21,7 +23,7 @@ export default function PolicyLayout({
         ← All privacy policies
       </Link>
       <header className="policy-header">
-        <h1>Privacy Policy</h1>
+        <h1>{title}</h1>
         <p className="subtitle">
           {appName} <span className="dot">·</span> {androidPackage}
         </p>
